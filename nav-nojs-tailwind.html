@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<header class="bg-white border-b border-gray-200">
+  <nav class="max-w-6xl px-1 sm:px-1 lg:px-1" aria-label="Main Navigation">
+    <div class="flex flex-wrap items-center justify-between py-4">
+      
+      <div class="flex">
+      <!-- Brand / Logo -->
+        <img  src="/images/logo1.png">
+        <a href="#" class="text-xl font-bold text-gray-900">Panaderia</a>
+      </div>
+      <!-- Hidden Checkbox Toggle (Controls Mobile Menu State) -->
+      <input type="checkbox" id="menu-toggle" class="peer sr-only" />
+
+      <!-- Hamburger Button (Visible only on mobile) -->
+      <label 
+        for="menu-toggle" 
+        class="cursor-pointer md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100 peer-focus-visible:ring-2 peer-focus-visible:ring-blue-500"
+        aria-label="Toggle Menu"
+      >
+        <!-- Hamburger SVG Icon -->
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </label>
+
+      <!-- Navigation Links -->
+      <ul class="hidden peer-checked:flex flex-col w-full mt-4 space-y-2 md:flex md:flex-row md:w-auto md:mt-0 md:space-y-0 md:space-x-8 text-gray-700 font-medium">
+        <li><a href="#" class="block py-2 hover:text-blue-600">Home</a></li>
+        <li><a href="#" class="block py-2 hover:text-blue-600">Features</a></li>
+        <li><a href="#" class="block py-2 hover:text-blue-600">Pricing</a></li>
+        <li><a href="#" class="block py-2 hover:text-blue-600">Contact</a></li>
+      </ul>
+
+    </div>
+  </nav>
+</header>
+    <header class="flex flex-wrap min-h-[600px] border-2 justify-center items-center gap-4 ">
+        <div class="flex justify-center items-center h-[200px] w-[200px] bg-blue-500 border-2 ">Item 1</div>
+        <div class="flex justify-center items-center h-[200px] w-[200px] bg-blue-500">Item 2</div>
+        <div class="flex justify-center items-center h-[200px] w-[200px] bg-blue-500">Item 3</div>
+        <div class="flex justify-center items-center h-[200px] w-[200px] bg-red-500 border-2 ">Item 4</div>
+    </header>
+<body>
+  
+</body>
+</html>
